@@ -88,4 +88,5 @@ order.
 - `.makefun/owner.json` committed with the account's payout wallet
   `H8PZhw7hBEULH2YAzE1Gg2cYuewp3xk7eZpxoPsDZUYv`.
 - README carries the three live make.fun badges and a link to the bounty
-  page; no `{owner}` placeholders remain in any URL.
+  page; every badge URL uses the concrete owner/repo, with no template
+  placeholder left in any URL.
